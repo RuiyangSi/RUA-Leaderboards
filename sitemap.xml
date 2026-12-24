@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/captain-4b/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/neso-4b/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/fast-rua-4b-sft/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/pear-27b/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/turborua-4b-rl/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/turborua-4b-sft/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/guava-4b/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/tinyastral-4b/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/pyrua-lean-coder-4b/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/model/spar-9b-rl-libero-fast/</loc></url>
+  <url><loc>https://littleor.github.io/RUA-Leaderboards/submit/</loc></url>
+</urlset>
